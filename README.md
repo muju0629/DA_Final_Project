@@ -124,6 +124,7 @@ Windows에서는 가상환경을 만든 뒤 `.venv\Scripts\activate`로 활성�
 | `05_post2022_youth_employment.ipynb` | 2022년 이후 청년 고용률 변화와 시나리오 |
 | `06_eda_did.ipynb` | DID를 위한 EDA |
 | `07_age20_24.ipynb` | 20~24세 분석: 고용률 하락의 직업별 분해와 DiD (MDIS 원자료 필요) |
+| `08_entry_vs_jobchange.ipynb` | 신규 입사자를 비취업 진입과 이직 입사로 나눈 DiD (MDIS 원자료 필요) |
 
 MDIS 원자료는 각자 받아서 `python -m src.mdis_files <받은 폴더>`로 `data/raw/mdis/`에 정리한다(받는 법은 설계 문서 8-7절).
 
